@@ -6,4 +6,4 @@ else:
     print("Given number is not multiple of 5,7,10,56")
 
 
-print("code executation successfully")
+#print("code executation successfully")
